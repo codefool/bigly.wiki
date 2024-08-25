@@ -11,7 +11,7 @@ b = 2, m = 5:  x <= 2^5 - 1 <= 32 - 1 <= 31.
 Conversely, the domain of a negative <i>x</i> is at most 0 and at least -(b^m - 1), or 0 >= <i>x</i> >= -(b^m - 1)
 
 ## Addition of positive <i>x</i>
-When adding two positive <i>x</i>, the sum is at most 2b^m - 2 and at least 0.
+When adding two positive <i>x</i>, the sum is at most 2b^m - 2 and at least 0, or 2b^m - 2 >= <i>x</i> >= 0
 Proof: x1 + x2 <= (b^n - 1) + (b^n -1) <= 2(b^n - 1) <= 2(b^n) - 2
 x1 = x2 = 0: 
 
@@ -28,6 +28,9 @@ b = 2, m = 5, x1 = 31, x2 = 31:
 : 62 <= 2(32) - 2
 : 62 <= 64 - 2
 : 62 <= 62
+
+Conversely, addition of two negative <i>x</i>, the sum is at lease -(2b^m - 2) and at most 0, or  0 >= <i>x</i>  >= -(2b^m - 2)
+
 
 ## Subtraction
 
